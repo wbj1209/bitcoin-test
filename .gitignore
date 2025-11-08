@@ -1,0 +1,23 @@
+# Environments
+.env
+.venv
+venv/
+env/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDEs and editors
+.idea/
+.vscode/
+.idx/
+
+# Build artifacts
+build/
+dist/
+
+# Other
+trade_history.csv
